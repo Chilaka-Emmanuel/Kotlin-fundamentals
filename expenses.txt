@@ -1,0 +1,3 @@
+PHY351 CA,2000.0,School stuff
+next laptop money,1200000.0,Appliance
+Books,3000.0,School stuff
